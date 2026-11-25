@@ -141,18 +141,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 46.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 48.0** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 53.5 |
+| Contract quality | 58.4 |
 | Contract governance | 35.6 |
-| Operational transparency | 18.4 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 26.3 |
+| Access clarity | 29.8 |
 
-**Agent readiness 44.3** — agent-ready (gated down from agent-native)
+**Agent readiness 43.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -177,8 +177,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
 
-**Regulatory alignment 37.3** — Insurance
+**Regulatory alignment 32.0** — Insurance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/180-insurance/](https://apis.io/providers/180-insurance/).
 
